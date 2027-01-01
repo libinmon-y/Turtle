@@ -1,0 +1,7 @@
+This folder holds the photos and music of the site.
+
+The .bin files are photos uploaded in the admin portal. They are encrypted: they only open inside the site, after login.
+Do not rename or delete them while the site still uses them.
+
+You can also put a photo here yourself (for example beach.jpg) and type its file name in the admin portal.
+A photo added that way is NOT encrypted: anyone who has its address, or can see the repository, can open it.
